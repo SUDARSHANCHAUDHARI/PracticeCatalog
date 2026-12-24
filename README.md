@@ -1,13 +1,12 @@
 # Practice Projects Catalog
 
-Private umbrella catalog for the **8** repositories in the SudarshanTechLabs **Practice Projects** category.
+Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Practice Projects** category.
 
 ## Repositories
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
 | [50-Projects-50-Days-main](https://github.com/SUDARSHANCHAUDHARI/50-Projects-50-Days-main) | 50 Mini Web Projects using Vannila HTML, CSS & Javascript | CSS | Public |
-| [CodingResources](https://github.com/SUDARSHANCHAUDHARI/CodingResources) | Coding resources and learning materials | Unknown | Public |
 | [CometCursor](https://github.com/SUDARSHANCHAUDHARI/CometCursor) | Native macOS menu-bar app that highlights the cursor with a customizable glowing halo, comet trail, and click ripples. | Swift | Private |
 | [FlyingBatAnimation](https://github.com/SUDARSHANCHAUDHARI/FlyingBatAnimation) | Flying bat animation demo — Android canvas animation example | HTML | Public |
 | [HundredsOfAppsIdeas](https://github.com/SUDARSHANCHAUDHARI/HundredsOfAppsIdeas) | Welcome to a comprehensive collection of programming projects designed to transform you from an intermediate developer into an expert coder. This collection focuses on practical, real-world applications that will build your portfolio and advance your career. | Unknown | Public |

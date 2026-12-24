@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-10
 
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 8 repositories; README.md now lists 7 (CodingResources was removed on 2026-12-24 because it no longer exists on GitHub), so the figures below are out of date.
+
 ## Summary
 
 - Repositories: 8
