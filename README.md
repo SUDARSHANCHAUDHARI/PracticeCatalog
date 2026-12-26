@@ -1,6 +1,8 @@
 # Practice Projects Catalog
 
-Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Practice Projects** category.
+Catalog of the **7** repositories in the SudarshanTechLabs **Practice Projects** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
