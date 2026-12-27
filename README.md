@@ -9,7 +9,7 @@ Links to repositories marked **Private** open only for the owner. Other visitors
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
 | [50-Projects-50-Days-main](https://github.com/SUDARSHANCHAUDHARI/50-Projects-50-Days-main) | 50 Mini Web Projects using Vannila HTML, CSS & Javascript | CSS | Public |
-| [CometCursor](https://github.com/SUDARSHANCHAUDHARI/CometCursor) | Native macOS menu-bar app that highlights the cursor with a customizable glowing halo, comet trail, and click ripples. | Swift | Private |
+| [DevRoadmap](https://github.com/SUDARSHANCHAUDHARI/DevRoadmap) | Practical roadmap for becoming a developer who ships | Markdown | Public |
 | [FlyingBatAnimation](https://github.com/SUDARSHANCHAUDHARI/FlyingBatAnimation) | Flying bat animation demo — Android canvas animation example | HTML | Public |
 | [HundredsOfAppsIdeas](https://github.com/SUDARSHANCHAUDHARI/HundredsOfAppsIdeas) | Welcome to a comprehensive collection of programming projects designed to transform you from an intermediate developer into an expert coder. This collection focuses on practical, real-world applications that will build your portfolio and advance your career. | Unknown | Public |
 | [MyNotes](https://github.com/SUDARSHANCHAUDHARI/MyNotes) | MyNotes - Note taking app | Unknown | Private |
