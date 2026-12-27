@@ -2,11 +2,13 @@
 
 Audit date: 2026-12-25
 
+Repository list updated: 2026-12-27
+
 ## Summary
 
 - Repositories: 7
-- Private: 3
-- Public: 4
+- Private: 2
+- Public: 5
 - Archived: 0
 - Root README present: 7/7
 - Local repositories with uncommitted changes: 1/7
@@ -15,13 +17,12 @@ Audit date: 2026-12-25
 
 | Language | Repositories |
 |---|---:|
+| Unknown | 3 |
 | CSS | 2 |
-| Unknown | 2 |
 | HTML | 1 |
 | JavaScript | 1 |
-| Swift | 1 |
 
-GitHub reports no primary language for `HundredsOfAppsIdeas` or `MyNotes`.
+GitHub reports no primary language for `DevRoadmap`, `HundredsOfAppsIdeas` or `MyNotes`.
 
 ## Local worktrees requiring care
 
